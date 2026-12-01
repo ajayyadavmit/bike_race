@@ -1,0 +1,17 @@
+# Python virtual environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# PyInstaller build output
+build/
+dist/
+*.spec
+
+# macOS disk images and temporary DMG staging folder
+*.dmg
+dmg_staging/
+
+# macOS metadata
+.DS_Store
